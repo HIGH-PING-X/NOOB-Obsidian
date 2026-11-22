@@ -1,8 +1,9 @@
 {
   "accentColor": "#ec6d3d",
-  "baseFontSize": 18,
+  "baseFontSize": 19,
   "translucency": true,
   "interfaceFontFamily": "Consolas,Dubai",
   "monospaceFontFamily": "Consolas",
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "showRibbon": true
 }

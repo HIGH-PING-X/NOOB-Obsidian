@@ -44,6 +44,7 @@
 | PELLIOT 风盾 P25                           | 软壳裤          |      | 699     |
 |                                          |              |      |         |
 | Haglöfs ROC Sight Softshell II           | 软壳裤          |      | 2200    |
+| Haglöfs rugged mountain pant             |              |      |         |
 |                                          |              |      |         |
 | Houdini More                             | 软壳裤          |      | 2555.5  |
 |                                          |              |      |         |

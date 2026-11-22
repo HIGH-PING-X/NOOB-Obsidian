@@ -1,13 +1,13 @@
 {
   "杂七杂八/Shopping List.md": {
-    "scroll": 107.98452361719423,
+    "scroll": 29.65498634995498,
     "cursor": {
       "from": {
-        "line": 165,
+        "line": 54,
         "ch": 0
       },
       "to": {
-        "line": 165,
+        "line": 54,
         "ch": 0
       }
     },
@@ -28,7 +28,7 @@
     "expandedKeys": []
   },
   "杂七杂八/MTB.md": {
-    "scroll": 40.884173317875515,
+    "scroll": 33.643986624919684,
     "cursor": {
       "from": {
         "line": 54,
@@ -42,29 +42,29 @@
     "expandedKeys": []
   },
   "杂七杂八/Outdoor.md": {
-    "scroll": 16.703794797861605,
+    "scroll": 46.1961799305363,
     "cursor": {
       "from": {
-        "line": 0,
-        "ch": 2
+        "line": 61,
+        "ch": 0
       },
       "to": {
-        "line": 0,
-        "ch": 2
+        "line": 61,
+        "ch": 0
       }
     },
     "expandedKeys": []
   },
   "杂七杂八/PC配置.md": {
-    "scroll": 83.38242626159573,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 112,
-        "ch": 9
+        "line": 0,
+        "ch": 2
       },
       "to": {
-        "line": 112,
-        "ch": 9
+        "line": 0,
+        "ch": 2
       }
     },
     "expandedKeys": []
@@ -185,12 +185,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 30,
-        "ch": 16
+        "line": 11,
+        "ch": 41
       },
       "to": {
-        "line": 30,
-        "ch": 16
+        "line": 11,
+        "ch": 41
       }
     },
     "expandedKeys": []
@@ -264,5 +264,17 @@
       }
     },
     "expandedKeys": []
+  },
+  "Adobe/Photoshop.md": {
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 7
+      },
+      "to": {
+        "line": 0,
+        "ch": 7
+      }
+    }
   }
 }
