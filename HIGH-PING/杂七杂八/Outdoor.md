@@ -31,7 +31,7 @@
 | Montbell Superior                        | 羽绒服          | 315  | 1000    |
 | Montbell EX Light Thermawrap             | 棉服           |      | 780     |
 | Montbell U.L. Thermawrap                 | 棉服           |      | 862     |
-| Montbell Trail Action                    | 半拉链中间层       |      | 458     |
+| Montbell CLIMAGRID Jacket                | 格子绒中间层       |      | 367     |
 | Montbell Cliff Guide Light               | 软壳裤          |      | 725     |
 | Montbell Alpine                          | 硬壳裤          |      | 1125    |
 |                                          |              |      |         |
