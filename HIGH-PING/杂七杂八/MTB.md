@@ -18,7 +18,6 @@
 |     | Ext Era v2.1                                                                                       | 13600  |
 | 刹车  | XTR M9220                                                                                          | 2230   |
 |     | HOPE EVO GR4                                                                                       | 3700   |
-|     | SRAM Maven ULT                                                                                     | 3000   |
 | 碟片  | MT905                                                                                              | 300    |
 |     | SRAM HS2                                                                                           | 244    |
 |     | magura storm hc                                                                                    | 205    |
